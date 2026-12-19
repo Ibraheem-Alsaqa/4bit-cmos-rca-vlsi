@@ -44,7 +44,7 @@ Full-custom transistor-level design, physical layout, and post-layout verificati
 
 ```text
 ├── full_adder.jelib      # Electric VLSI 9.08 library (1-bit & 4-bit schematics and layouts)
-├── aaa.spi               # 1-bit Full Adder post-layout SPICE netlist
+├── 1bit.spi               # 1-bit Full Adder post-layout SPICE netlist
 ├── 4bit.spi              # 4-bit RCA post-layout SPICE netlist & 512-state testbench
 ├── Tech_models.txt       # PTM 32 nm transistor model parameters
 ├── IEEE_Paper.pdf        # Full IEEE-formatted technical report (methodology, K-maps, waveforms)

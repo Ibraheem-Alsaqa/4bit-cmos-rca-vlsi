@@ -47,5 +47,5 @@ Full-custom transistor-level design, physical layout, and post-layout verificati
 ├── 1bit.spi               # 1-bit Full Adder post-layout SPICE netlist
 ├── 4bit.spi              # 4-bit RCA post-layout SPICE netlist & 512-state testbench
 ├── Tech_models.txt       # PTM 32 nm transistor model parameters
-├── Design__Physical_Layout__and_Performance_Characterization_of_a_112_Transistor_4_Bit_Static_CMOS_Ripple_Carry_Adder.pdf    -->     # Full IEEE-formatted technical report (methodology, K-maps, waveforms)
+├── Design__Physical_Layout__and_Performance_Characterization_of_a_112_Transistor_4_Bit_Static_CMOS_Ripple_Carry_Adder.pdf  -->     # Full IEEE-formatted technical report (methodology, K-maps, waveforms)
 └── README.md             # Project documentation

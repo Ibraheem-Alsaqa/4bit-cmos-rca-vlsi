@@ -1,0 +1,71 @@
+*** SPICE deck for cell aaa{lay} from library full
+*** Created on الأربعاء كانون الأول ١٦, ٢٠٢٦ ٢٠:٥٠:١٧
+*** Last revised on الجمعة كانون الأول ١٨, ٢٠٢٦ ١٨:٠٣:٥٧
+*** Written on الجمعة كانون الأول ١٨, ٢٠٢٦ ١٨:٠٤:٤٦ by Electric VLSI Design System, version 9.08
+*** Layout tech: mocmos, foundry MOSIS
+*** UC SPICE *** , MIN_RESIST 4.0, MIN_CAPAC 0.1FF
+
+*** TOP LEVEL CELL: aaa{lay}
+Mnmos@0 gnd A net@1 gnd nmos L=0.032U W=0.064U AS=0.014P AD=0.04P PS=0.592U PD=1.346U
+Mnmos@1 net@1 B C_Out_bar gnd nmos L=0.032U W=0.064U AS=0.016P AD=0.014P PS=0.688U PD=0.592U
+Mnmos@2 C_Out_bar Cin net@9 gnd nmos L=0.032U W=0.064U AS=0.015P AD=0.016P PS=0.645U PD=0.688U
+Mnmos@3 net@9 A gnd gnd nmos L=0.032U W=0.064U AS=0.04P AD=0.015P PS=1.346U PD=0.645U
+Mnmos@4 gnd B net@9 gnd nmos L=0.032U W=0.064U AS=0.015P AD=0.04P PS=0.645U PD=1.346U
+Mnmos@5 C_Out C_Out_bar gnd gnd Nmos L=0.032U W=0.064U AS=0.04P AD=0.016P PS=1.346U PD=0.672U
+Mnmos@6 gnd A net@129 gnd nmos L=0.032U W=0.064U AS=0.014P AD=0.04P PS=0.608U PD=1.346U
+Mnmos@7 net@129 B net@131 gnd nmos L=0.032U W=0.064U AS=0.015P AD=0.014P PS=0.64U PD=0.608U
+Mnmos@8 net@131 Cin Sum_Bar gnd nmos L=0.032U W=0.064U AS=0.015P AD=0.015P PS=0.672U PD=0.64U
+Mnmos@9 Sum_Bar C_Out_bar net@136 gnd nmos L=0.032U W=0.064U AS=0.014P AD=0.015P PS=0.592U PD=0.672U
+Mnmos@11 gnd B net@136 gnd nmos L=0.032U W=0.064U AS=0.014P AD=0.04P PS=0.592U PD=1.346U
+Mnmos@12 net@136 Cin gnd gnd nmos L=0.032U W=0.064U AS=0.04P AD=0.014P PS=1.346U PD=0.592U
+Mnmos@14 net@136 A gnd gnd nmos L=0.032U W=0.064U AS=0.04P AD=0.014P PS=1.346U PD=0.592U
+Mnmos@15 Sum Sum_Bar gnd gnd Nmos L=0.032U W=0.064U AS=0.04P AD=0.016P PS=1.346U PD=0.672U
+Mpmos@1 net@24 B C_Out_bar vdd pmos L=0.032U W=0.128U AS=0.016P AD=0.017P PS=0.688U PD=0.736U
+Mpmos@2 C_Out_bar Cin net@20 vdd pmos L=0.032U W=0.128U AS=0.018P AD=0.016P PS=0.805U PD=0.688U
+Mpmos@3 net@20 A vdd vdd pmos L=0.032U W=0.128U AS=0.049P AD=0.018P PS=1.509U PD=0.805U
+Mpmos@4 vdd B net@20 vdd pmos L=0.032U W=0.128U AS=0.018P AD=0.049P PS=0.805U PD=1.509U
+Mpmos@5 C_Out C_Out_bar vdd vdd Pmos L=0.032U W=0.128U AS=0.049P AD=0.016P PS=1.509U PD=0.672U
+Mpmos@6 vdd A net@158 vdd pmos L=0.032U W=0.128U AS=0.017P AD=0.049P PS=0.72U PD=1.509U
+Mpmos@7 net@158 B net@156 vdd pmos L=0.032U W=0.128U AS=0.017P AD=0.017P PS=0.752U PD=0.72U
+Mpmos@8 net@156 Cin Sum_Bar vdd pmos L=0.032U W=0.128U AS=0.015P AD=0.017P PS=0.672U PD=0.752U
+Mpmos@9 Sum_Bar C_Out_bar net@160 vdd pmos L=0.032U W=0.128U AS=0.018P AD=0.015P PS=0.784U PD=0.672U
+Mpmos@10 net@160 A vdd vdd pmos L=0.032U W=0.128U AS=0.049P AD=0.018P PS=1.509U PD=0.784U
+Mpmos@11 vdd B net@160 vdd pmos L=0.032U W=0.128U AS=0.018P AD=0.049P PS=0.784U PD=1.509U
+Mpmos@12 net@160 Cin vdd vdd pmos L=0.032U W=0.128U AS=0.049P AD=0.018P PS=1.509U PD=0.784U
+Mpmos@13 Sum Sum_Bar vdd vdd Pmos L=0.032U W=0.128U AS=0.049P AD=0.016P PS=1.509U PD=0.672U
+Mpmos@14 vdd A net@24 vdd pmos L=0.032U W=0.128U AS=0.017P AD=0.049P PS=0.736U PD=1.509U
+
+* Spice Code nodes in cell cell 'aaa{lay}'
+vgnd GND 0 0
+vdd VDD 0 DC 1.2
+vin A 0 PULSE(0 1.2 0 1n 1n 20n 40n 5)
+vin2 B 0 PULSE(0 1.2 0 1n 1n 40n 80n 5)
+vin3 Cin 0 PULSE(0 1.2 0 1n 1n 80n 160n 5)
+cload1 C_Out_bar 0 50fF
+cload2 Sum_bar 0 50fF
+.tran 0 160n
+.include "C:\Users\eng ibraheem\Desktop\full adder\Tech_models.txt"
+
+* --- 1. Propagation Delay for Sum (50% = 0.6V) ---
+.meas tran t_pHL_sum  TRIG V(A) VAL=0.6 FALL=1 TARG V(Sum) VAL=0.6 FALL=1
+.meas tran t_pLH_sum  TRIG V(A) VAL=0.6 FALL=2 TARG V(Sum) VAL=0.6 RISE=2
+.meas tran t_p_sum    PARAM (t_pHL_sum + t_pLH_sum)/2
+
+* --- 2. Propagation Delay for C_Out (50% = 0.6V) ---
+.meas tran t_pHL_cout TRIG V(A) VAL=0.6 FALL=2 TARG V(C_Out) VAL=0.6 FALL=1
+.meas tran t_pLH_cout TRIG V(A) VAL=0.6 RISE=3 TARG V(C_Out) VAL=0.6 RISE=2
+.meas tran t_p_cout   PARAM (t_pHL_cout + t_pLH_cout)/2
+
+* --- 3. Rise & Fall Times (10% to 90%: 0.12V <-> 1.08V) ---
+.meas tran t_r_sum    TRIG V(Sum)   VAL=0.12 TD=55n RISE=1 TARG V(Sum)   VAL=1.08 TD=55n RISE=1
+.meas tran t_f_sum    TRIG V(Sum)   VAL=1.08 FALL=1 TARG V(Sum)   VAL=0.12 FALL=1
+.meas tran t_r_cout   TRIG V(C_Out) VAL=0.12 RISE=2 TARG V(C_Out) VAL=1.08 RISE=2
+.meas tran t_f_cout   TRIG V(C_Out) VAL=1.08 FALL=1 TARG V(C_Out) VAL=0.12 FALL=1
+
+* --- 4. Power Consumption, Energy & PDP (0 to 160ns) ---
+.meas tran P_avg      AVG   -(I(vdd)*1.2) FROM=0 TO=160n
+.meas tran E_total    INTEG -(I(vdd)*1.2) FROM=0 TO=160n
+.meas tran PDP_sum    PARAM P_avg * t_p_sum
+
+.END
+
